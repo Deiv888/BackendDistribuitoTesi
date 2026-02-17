@@ -1,0 +1,10 @@
+__pychache__
+venv/
+.env
+.vscode
+locustfile.py 
+locustfile-trade.py 
+Dockerfile
+docker-compose.yml
+report.html
+risultati.prof
